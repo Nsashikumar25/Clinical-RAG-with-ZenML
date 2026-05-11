@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.DS_Store
+*.log
+.zenml/
+models/
+.ipynb_checkpoints/
+
+# Package build files
+*.egg-info/
+build/
+dist/
